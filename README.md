@@ -1,4 +1,18 @@
-# 🤖 AgentTest AI
+# AgentTest AI
+
+**Automotive QA** · [Portfolio](https://github.com/krsatyam90/product-portfolio)
+
+Can a reviewer trace a failed infotainment test back to the requirement?
+
+```mermaid
+flowchart LR
+  A["Requirement"] --> B["Generated tests"] --> C["Evidence report"]
+  style A fill:#fff2cb,stroke:#87532c,color:#241d18
+  style B fill:#ffcfba,stroke:#a23f20,color:#241d18
+  style C fill:#28221e,stroke:#28221e,color:#ffffff
+```
+
+**Suggested evaluation** — Inspect the traceability matrix for missing conditions and require review before running generated tests.
 
 > **Agentic QA System** — From stakeholder requirement to full test report in one click.
 
