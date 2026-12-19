@@ -1,5 +1,12 @@
 # AgentTest AI
 
+## Start with a requirement
+
+Download [index.html](index.html) and open it locally. Enter one condition per line, for example `Call ends -> Music resumes`. Export the draft cases as JSON. The local templates preserve line references, flag incomplete requirements and leave recovery behaviour open for review. They do not control a device or require an API key.
+
+## Original implementation
+
+
 **Automotive QA** · [Portfolio](https://github.com/krsatyam90/product-portfolio)
 
 Can a reviewer trace a failed infotainment test back to the requirement?
