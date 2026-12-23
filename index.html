@@ -20,18 +20,6 @@ function show(text, bars=[]){
   $('bars').append(document.createElement('br'),name+'   '+n,b)
  }
 }
-async function remote(url,process){
- $('note').textContent='Requesting public data…'
- $('load').disabled=true
- try{
-  const res=await fetch(url,{signal:AbortSignal.timeout(12000),credentials:'omit'})
-  if(!res.ok)throw new Error('HTTP '+res.status)
-  const msg=process(await res.json())
-  $('note').textContent=msg+' · Retrieved '+new Date().toLocaleString()
- }catch(e){$('note').textContent='Refresh failed. No new data loaded. '+e.message}
- finally{$('load').disabled=false}
-}
-
 let cases=[]
 function build(){
  cases=[];let incomplete=0
